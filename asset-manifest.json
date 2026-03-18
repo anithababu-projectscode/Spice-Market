@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/Spice-Market/static/css/main.0fb1fbfe.css",
+    "main.js": "/Spice-Market/static/js/main.5158bbd1.js",
+    "static/js/453.91988909.chunk.js": "/Spice-Market/static/js/453.91988909.chunk.js",
+    "static/media/garam.webp": "/Spice-Market/static/media/garam.7e76289893531e35f093.webp",
+    "static/media/cardamom.jpg": "/Spice-Market/static/media/cardamom.024859f3083efe82bfc4.jpg",
+    "static/media/cloves.jpg": "/Spice-Market/static/media/cloves.5651a6f3884e170fe98c.jpg",
+    "static/media/chili.jpg": "/Spice-Market/static/media/chili.9f37c2b8028a345d1062.jpg",
+    "static/media/cumin.webp": "/Spice-Market/static/media/cumin.4b10fda41a6883828717.webp",
+    "static/media/spice4.jpg": "/Spice-Market/static/media/spice4.e5486459bd946f37ce54.jpg",
+    "static/media/spice1.jpg": "/Spice-Market/static/media/spice1.8f49f2cabbbc887facd2.jpg",
+    "static/media/termeric.avif": "/Spice-Market/static/media/termeric.85e0ef6f0c1ad35c69e9.avif",
+    "index.html": "/Spice-Market/index.html",
+    "main.0fb1fbfe.css.map": "/Spice-Market/static/css/main.0fb1fbfe.css.map",
+    "main.5158bbd1.js.map": "/Spice-Market/static/js/main.5158bbd1.js.map",
+    "453.91988909.chunk.js.map": "/Spice-Market/static/js/453.91988909.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0fb1fbfe.css",
+    "static/js/main.5158bbd1.js"
+  ]
+}
